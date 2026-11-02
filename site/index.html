@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Сейт-Ахмет Балаев — портфолио</title>
+  <meta name="description" content="Сейт-Ахмет Балаев — фронтенд и 3D в браузере. Рыцарь из 150 000 частиц пепла." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div class="loader">Пепел собирается…</div>
+
+  <header class="nav">
+    <a class="mark" href="#top"><span>✦</span> Сейт-Ахмет Балаев</a>
+    <nav>
+      <a href="#about">Обо мне</a>
+      <a href="#works">Работы</a>
+      <a href="#contact">Связь</a>
+      <a href="https://github.com/Sait5" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <aside class="rail" aria-hidden="true">
+    <a href="#top" class="on">I</a>
+    <a href="#about">II</a>
+    <a href="#works">III</a>
+    <a href="#contact">IV</a>
+  </aside>
+
+  <main>
+    <section id="top" class="panel hero" data-stage="0">
+      <div class="copy">
+        <p class="eyebrow">Сейт-Ахмет Балаев · Frontend · 3D</p>
+        <h1>Сайты, которые<br /><em>оживают</em></h1>
+        <p class="lead">Собираю живые 3D-миры прямо в браузере — от первой модели в Blender до последнего шейдера.</p>
+        <p class="hint">Проведи курсором по рыцарю — он сделан из 150 000 частиц пепла.</p>
+      </div>
+      <div class="scroll-cue"><span></span>Листай вниз</div>
+    </section>
+
+    <section id="about" class="panel about" data-stage="1">
+      <div class="copy">
+        <p class="eyebrow">II — Обо мне</p>
+        <h2>Ремесло,<br />а не шаблон</h2>
+        <p>Я Сейт-Ахмет Балаев, фронтенд-разработчик. Пишу код с 2023 года: начинал с HTML-страниц, теперь делаю 3D-витрины, интерактивные истории и собственный браузер. Каждый проект — с нуля: сцены в Blender, шейдеры и физика на three.js, интерфейс на Vue или React.</p>
+        <div class="stats">
+          <div><b>59</b><span>открытых репозиториев</span></div>
+          <div><b>2023</b><span>первый коммит</span></div>
+          <div><b>3D</b><span>сайты, витрины, браузер</span></div>
+        </div>
+        <ul class="craft">
+          <li><b>Vue и Nuxt</b><span>основной стек</span></li>
+          <li><b>React и Next.js</b><span>TypeScript, React Three Fiber</span></li>
+          <li><b>three.js и Blender</b><span>3D, шейдеры, частицы на GPU</span></li>
+          <li><b>Angular, Node.js</b><span>а ещё MongoDB и PHP</span></li>
+        </ul>
+        <a class="more" href="https://github.com/Sait5" target="_blank" rel="noopener">Все проекты на GitHub ↗</a>
+      </div>
+    </section>
+
+    <section id="works" class="panel works" data-stage="2">
+      <div class="works-head">
+        <p class="eyebrow">III — Работы</p>
+        <h2>Выкованное</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-art art-1"><span>I</span></div>
+          <div class="card-body">
+            <h3><a href="https://project-rkm9y.vercel.app" target="_blank" rel="noopener">Velocity Atelier ↗</a></h3>
+            <p>3D-автосалон в браузере: суперкары открывают двери, крутят колёсами и выезжают на карты — тоннель, соляное озеро, горы, зима.</p>
+            <p class="tags">Nuxt · three.js · Blender</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-art art-2"><span>II</span></div>
+          <div class="card-body">
+            <h3><a href="https://github.com/Sait5/horizon-browser" target="_blank" rel="noopener">Horizon ↗</a></h3>
+            <p>Собственный браузер для Windows: свой поиск, живые обои, сейф паролей и VPN.</p>
+            <p class="tags">Desktop · JavaScript</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-art art-3"><span>III</span></div>
+          <div class="card-body">
+            <h3><a href="https://github.com/Sait5/ash-knight-portfolio" target="_blank" rel="noopener">Рыцарь из пепла ↗</a></h3>
+            <p>Этот сайт. 150 000 частиц, физика на видеокарте и рыцарь из Blender, который рассыпается и собирается заново.</p>
+            <p class="tags">three.js · GPGPU · Blender</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="panel contact" data-stage="3">
+      <div class="copy">
+        <p class="eyebrow">IV — Связь</p>
+        <p class="lead">Есть идея, которая должна поражать с первой секунды? Расскажи — выкуем её вместе.</p>
+        <p class="handles">@Saitama000001 · balaevs134@gmail.com</p>
+        <div class="links">
+          <a class="btn" href="https://t.me/Saitama000001" target="_blank" rel="noopener">Telegram</a>
+          <a class="btn ghost" href="mailto:balaevs134@gmail.com">Почта</a>
+          <a class="btn ghost" href="https://github.com/Sait5" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <footer>
+        <span>© 2026 Сейт-Ахмет Балаев</span>
+        <span>Модель рыцаря: «The Forgotten Knight» — dark_igorek, CC BY 4.0</span>
+      </footer>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
